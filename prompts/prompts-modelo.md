@@ -1,6 +1,6 @@
 # Prompts modelo
 
-Troque os campos entre colchetes. Prompt bom tem missão, travas e formato de saída.
+Troque os campos entre colchetes. Prompt bom tem missão, travas e formato de saída. Antes de delegar, classifique tipo, risco, prazo e custo máximo: tarefa simples não usa modelo caro, e saída pública ou de risco ganha revisão cruzada. Contrato completo em [templates/contrato-de-tarefa.md](../templates/contrato-de-tarefa.md).
 
 ## Tendências
 ```

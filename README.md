@@ -23,6 +23,12 @@ Em vez de pedir tudo para "uma IA", você monta uma equipe: cada modelo recebe u
 
 Detalhe de cada cargo, autonomia e trava: [docs/papeis.md](docs/papeis.md)
 
+## Terceirização inteligente
+
+Cargo sozinho não basta. Para custo, qualidade e controle andarem juntos, a operação usa roteador por tarefa, contrato de saída, revisão cruzada por risco, placar de especialistas, biblioteca viva de templates, paralelismo só sem dependência e teto com parada automática. Vale para qualquer projeto, não só canal de vídeos.
+
+Guia prático: [docs/terceirizacao-inteligente.md](docs/terceirizacao-inteligente.md) · Templates: [contrato de tarefa](templates/contrato-de-tarefa.md) e [placar de especialistas](templates/placar-especialistas.md)
+
 ## Comece em 1 dia
 
 1. Escolha um nicho estreito e um formato repetível. Exemplo deste guia: uma curiosidade por vídeo.
@@ -36,6 +42,7 @@ Detalhe de cada cargo, autonomia e trava: [docs/papeis.md](docs/papeis.md)
 ## O que tem aqui
 
 - [docs/papeis.md](docs/papeis.md) — cargos, missão, autonomia e travas
+- [docs/terceirizacao-inteligente.md](docs/terceirizacao-inteligente.md) — roteador, contrato, revisão por risco, placar, biblioteca viva, paralelismo e parada automática
 - [docs/passo-a-passo-canal-dark.md](docs/passo-a-passo-canal-dark.md) — do tema ao vídeo publicado
 - [docs/modelagem-e-tendencias.md](docs/modelagem-e-tendencias.md) — modelar vídeo em alta sem copiar
 - [docs/custos-limites-e-riscos.md](docs/custos-limites-e-riscos.md) — custo honesto, limites gratuitos e riscos
