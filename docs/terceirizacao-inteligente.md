@@ -48,6 +48,8 @@ Em poucas semanas, o placar responde: quem acerta em cada cargo, quem demora, qu
 
 ## 5. Biblioteca viva
 
+- Tarefa que **será feita mais de uma vez** (recorrência prevista, rotina ou 2+ execuções no plano) já gera **skill do cargo e registro no playbook**, sem esperar repetir para só então documentar: passo a passo, travas, erros aprendidos e critério de aceite, carregada automaticamente nas próximas execuções.
+- Agente ou rotina pode criar **skill e agente auxiliar** para ajudar na própria tarefa quando isso reduzir retrabalho ou custo, respeitando os limites da seção 8. Criação registrada com data e motivo, para auditoria.
 - Prompt que funcionou vira **template versionado** (v1, v2...), com o motivo da mudança.
 - Erro repetido vira **regra** na skill/checklist do cargo, na mesma execução em que foi descoberto.
 - Ativo aprovado (personagem, cenário, layout, texto-base) é reutilizado antes de gerar novo.
@@ -72,6 +74,39 @@ Defina teto por projeto/dia e pare sem discutir quando aparecer:
 - custo acima do teto combinado.
 
 Parar uma tarefa não precisa travar o projeto inteiro: registre o bloqueio, siga com o que não depende dela e avise quem decide. Nunca contorne captcha, nunca peça código em chat e nunca insista em aba bloqueada.
+
+## 8. Limites de autonomia
+
+Limite organizado não é limite aumentado. A regra separa o que anda sozinho do que para e chama quem decide.
+
+**Interno livre** (sem pedir permissão a cada vez):
+
+- criar e atualizar skill, playbook, template e agente auxiliar interno;
+- consultar especialista gratuito e usar a interface web como fallback;
+- corrigir erro próprio, atualizar painel de estado, registrar decisão e placar;
+- publicar somente onde o fluxo já foi autorizado e a revisão aprovou.
+
+**Para e chama quem decide** (sugerir é livre e esperado; executar, só após o sim):
+
+- identidade: foto, nome, @, conta nova ou troca de conta;
+- custo: pagamento, plano, compra ou aumento de cadência;
+- post em perfil pessoal sem aprovação, enquanto a autonomia maior não for liberada;
+- segurança: captcha, código, senha, chave de API, token, conta errada ou dúvida sobre a conta certa;
+- privacidade e fato: fato sem fonte, dado interno do trabalho, telefone ou e-mail de alguém;
+- apagar conteúdo, repositório ou arquivo do dono;
+- exceção ao checklist combinado.
+
+Nesses temas o agente pode e deve **sugerir com motivo, custo e risco** — o que não pode é executar antes da aprovação.
+
+**Teto operacional:**
+
+- 1 agente principal por rotina; auxiliar só se economizar tempo ou custo de verdade;
+- revisão cruzada só em saída pública ou risco alto (seção 3);
+- especialista que falhar **2 vezes** na mesma tarefa — timeout, erro, limite ou saída fora do critério de aceite — troca de rota ou para e reporta. Não insistir.
+
+## 9. Sincronização automática de regras
+
+Regra nova ou corrigida não fica só na conversa. Na **mesma execução**, sincronize onde ela vive: memória do projeto, skill/playbook, painel de estado e repositório público quando aplicável — sem esperar o dono perguntar se precisa atualizar. Quem executa a rotina registra o resultado e a decisão na mesma execução; painel desatualizado é tratado como erro da rotina, não como detalhe.
 
 ## Ordem prática para começar
 
