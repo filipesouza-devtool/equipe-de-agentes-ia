@@ -29,6 +29,12 @@ Cargo sozinho não basta. Para custo, qualidade e controle andarem juntos, a ope
 
 Guia prático: [docs/terceirizacao-inteligente.md](docs/terceirizacao-inteligente.md) · Templates: [contrato de tarefa](templates/contrato-de-tarefa.md) e [placar de especialistas](templates/placar-especialistas.md)
 
+## Estrutura atual
+
+Depois de operar, o sistema ganhou máquina local a custo zero para o repetitivo, pesquisa com função e teto por ferramenta, transcrição local, base de conhecimento destilada, casos de avaliação por rotina e pacote anti-peso equilibrado para reduzir o limite do modelo principal sem derrubar qualidade.
+
+Detalhe: [docs/estrutura-atual.md](docs/estrutura-atual.md)
+
 ## Comece em 1 dia
 
 1. Escolha um nicho estreito e um formato repetível. Exemplo deste guia: uma curiosidade por vídeo.
@@ -43,6 +49,7 @@ Guia prático: [docs/terceirizacao-inteligente.md](docs/terceirizacao-inteligent
 
 - [docs/papeis.md](docs/papeis.md) — cargos, missão, autonomia e travas
 - [docs/terceirizacao-inteligente.md](docs/terceirizacao-inteligente.md) — roteador, contrato, revisão por risco, placar, biblioteca viva, paralelismo e parada automática
+- [docs/estrutura-atual.md](docs/estrutura-atual.md) — terceirização por cargo, máquina local, pesquisa com teto, transcrição local, base de conhecimento, avaliação, anti-peso e travas
 - [docs/passo-a-passo-canal-dark.md](docs/passo-a-passo-canal-dark.md) — do tema ao vídeo publicado
 - [docs/modelagem-e-tendencias.md](docs/modelagem-e-tendencias.md) — modelar vídeo em alta sem copiar
 - [docs/custos-limites-e-riscos.md](docs/custos-limites-e-riscos.md) — custo honesto, limites gratuitos e riscos
