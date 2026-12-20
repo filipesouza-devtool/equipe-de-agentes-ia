@@ -35,6 +35,12 @@ Depois de operar, o sistema ganhou máquina local a custo zero para o repetitivo
 
 Detalhe: [docs/estrutura-atual.md](docs/estrutura-atual.md)
 
+## Governança e aprendizado
+
+Operar de verdade cobrou governança enxuta: handoff separando **FATO** verificado de **SINAL** hipótese, veredito `confirm` antes de ação externa de identidade/custo/cadência/publicação pessoal, intenção→confirmada com leitura de volta, erro virando caso de avaliação + diff revisado, `status.md` por projeto como ponteiro, aprendizado semanal por lacuna com teto e skills externas como referência — nunca fonte da regra. Sugestão nova entra com amostra e autonomia gradual, conforme o dono aprova.
+
+Guia prático: [docs/governanca-e-aprendizado.md](docs/governanca-e-aprendizado.md)
+
 ## Comece em 1 dia
 
 1. Escolha um nicho estreito e um formato repetível. Exemplo deste guia: uma curiosidade por vídeo.
@@ -50,6 +56,7 @@ Detalhe: [docs/estrutura-atual.md](docs/estrutura-atual.md)
 - [docs/papeis.md](docs/papeis.md) — cargos, missão, autonomia e travas
 - [docs/terceirizacao-inteligente.md](docs/terceirizacao-inteligente.md) — roteador, contrato, revisão por risco, placar, biblioteca viva, paralelismo e parada automática
 - [docs/estrutura-atual.md](docs/estrutura-atual.md) — terceirização por cargo, máquina local, pesquisa com teto, transcrição local, base de conhecimento, avaliação, anti-peso e travas
+- [docs/governanca-e-aprendizado.md](docs/governanca-e-aprendizado.md) — handoff FATO x SINAL, `confirm` em ação externa, intenção→confirmada, erro→eval+diff, `status.md`, aprendizado semanal, skills externas como referência e autonomia gradual
 - [docs/passo-a-passo-canal-dark.md](docs/passo-a-passo-canal-dark.md) — do tema ao vídeo publicado
 - [docs/modelagem-e-tendencias.md](docs/modelagem-e-tendencias.md) — modelar vídeo em alta sem copiar
 - [docs/custos-limites-e-riscos.md](docs/custos-limites-e-riscos.md) — custo honesto, limites gratuitos e riscos
